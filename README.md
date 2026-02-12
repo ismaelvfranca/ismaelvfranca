@@ -4,7 +4,7 @@
 
 -linguagens que estou aprendendo pyton e postgresql
 
--contato: ismaelvieirafranca17@gmail.com
+-contato: vieirafrancaismael7@gmail.com
 
 
 
